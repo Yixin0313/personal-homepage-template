@@ -1,20 +1,13 @@
-[![XX](https://img.shields.io/badge/XX-github-blue?logo=github)](https://github.com/XX)
 
-I'm currently pursuing a Master's degree in XX at the Department of XX, XX University, XX.
+I'm currently working at Hisilicon , Digital IC designer. 
 
 #### Email  
-<code>XX@XX.XX</code>  
-<code>XX@XX.XX</code>
+<code>tinsika.chen@hisilicon.com</code>  
+<code>sijia5683@163.com</code>
 
 #### Education  
-**XX University**, Master of XX (XX – XX)  
-• GPA: XX/XX  
-
-**XX University**, Exchange student <br>  
-• As a XX, represented my college as an outstanding student for a XX exchange program.  
-
-**XX University**, Honours Bachelor of XX (XX – XX)  
-• GPA: XX/XX (top XX%)  
+**Waseda University**, Master of Microelectronics Engineering (2016 – 2018)<br> 
+**University of Electronic Science and Technology of China**, Bachelor of Communications Engineering (2012 – 2016)<br> 
 
 #### Research Interests  
-XX, XX, XX, XX.
+SoC, Memory Subsystem, NoC
