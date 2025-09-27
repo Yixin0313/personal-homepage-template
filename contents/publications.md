@@ -7,7 +7,7 @@ Here is the paper I have posted on arXiv.
   
   [arXiv:2409.06418](https://arxiv.org/abs/arXiv:2409.06418)
 
-- With Kaizhe Chen, Chunyan Hu and Shiping Liu.
+- With Kaizhe Chen, Chunyang Hu and Shiping Liu.
 
   Ricci curvature, diameter and eigenvalues of amply regular graphs.
 
