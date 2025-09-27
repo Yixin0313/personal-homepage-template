@@ -1,8 +1,11 @@
 
-I am currently a Ph.D. student at the School of Mathematical Sciences. I'd be hapyy to make friends with you and discuss math together. You can reach me by Email.
+I am currently a Ph.D. student at the School of Mathematical Sciences. I'd be hapyy to make friends with you and discuss math together. You can reach me by Email or QQ.
 
 #### Email  
 hengz@mail.ustc.edu.cn
+
+#### QQ
+2501260820
 
 #### Research Interests  
 My current research interests lie in topics from discrete geometric analysis. There are three kinds of problems which I am particularly interested in:
