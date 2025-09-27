@@ -1,31 +1,31 @@
 For convenience, I do not show the journal acceptance or publication status of these articles, but only provide the arXiv links.
 Here is the paper I have posted on arXiv.
 
-- With Kaizhe Chen and Shiping Liu.
+- 1.With Kaizhe Chen and Shiping Liu.
 
   Curvature and local matchings of conference graphs and extensions.
   
   [arXiv:2409.06418](https://arxiv.org/abs/arXiv:2409.06418)
 
-- With Kaizhe Chen, Chunyang Hu and Shiping Liu.
+- 2.With Kaizhe Chen, Chunyang Hu and Shiping Liu.
 
   Ricci curvature, diameter and eigenvalues of amply regular graphs.
 
   [arXiv:2410.21055](https://arxiv.org/abs/arXiv:2410.21055)
 
-- With Shiping Liu.
+- 3.With Shiping Liu.
   
   Monotonic normalized heat diffusion for distance-regular graphs with classical parameters of diameter 3.
 
   [arXiv:2505.04314](https://arxiv.org/abs/arXiv:2505.04314)
 
-- With Kaizhe Chen.
+- 4.With Kaizhe Chen.
 
   Existence results for Tzitzeica equation via topological degree method on graphs.
 
   [arXiv:2505.19704](https://arxiv.org/abs/arXiv:2505.19704)
 
-- With Zhiqiang Wan.
+- 5.With Zhiqiang Wan.
 
   Strichartz estimate for discrete Schrodinger equation on layered King's grid.
 
