@@ -12,4 +12,4 @@ My current research interests lie in topics from discrete geometric analysis. Th
  1. Problems guided by ideas from (Riemannian) geometry and global analysis.
  2. Problems concerned in graph theory or theoretical computer science which may be attacked by geometric analysis methods.
  3. (Harmonic; Nonlinear) analysis methods/results that can guide the investigation of new phenomena in discrete spaces.
- 4. Discrete methods/results that can guide the investigation of new phenomena in continuous spaces.
+ 4. Discrete (geometry; analysis) methods/results that can guide the investigation of new phenomena in continuous spaces.
