@@ -23,7 +23,12 @@ Here is the paper I have posted on arXiv.
 
 5 - With Zhiqiang Wan.  [arXiv:2507.20142](https://arxiv.org/abs/arXiv:2507.20142)
 
-  Strichartz estimate for discrete Schrodinger equation on layered King's grid.
+  Strichartz estimate for discrete Schrödinger equation on layered King's grid.
+
+6 - With Zhiqiang Wan.  [arXiv:2511.10358](https://arxiv.org/abs/arXiv:2511.10358)
+
+  Observable sets for free Schrödinger equation on combinatorial graphs.
+
 
 
 
