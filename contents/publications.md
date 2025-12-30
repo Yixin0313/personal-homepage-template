@@ -29,6 +29,10 @@ Here is the paper I have posted on arXiv.
 
   Observable sets for free Schrödinger equation on combinatorial graphs.
 
+7 - With Zhiqiang Wan.  [arXiv:2512.22613](https://arxiv.org/abs/arXiv:2512.22613)
+
+  Dispersive estimates for discrete Klein-Gordon equations on one-dimensional lattice with quasi-periodic potentials.
+
 
 
 
