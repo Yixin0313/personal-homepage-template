@@ -1,3 +1,2 @@
-- 校级一等奖学金, 2022.  
+- Keep a secret
 
-- Outstanding Graduation Thesis, XXX University, 2023. 
