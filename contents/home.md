@@ -1,20 +1,18 @@
-[![XX](https://img.shields.io/badge/XX-github-blue?logo=github)](https://github.com/XX)
+[![Haochen Yang](https://img.shields.io/badge/Haochen_Yang-github-blue?logo=github)](https://github.com/yanghc12323)
 
-I'm currently pursuing a Master's degree in XX at the Department of XX, XX University, XX.
+I'm currently pursuing a B.S. in Mathematical Foundations & Industrial Engineering at Weiyang College, Tsinghua University.
 
-#### Email  
-<code>XX@XX.XX</code>  
-<code>XX@XX.XX</code>
+#### Email
+<code>yanghc23@mails.tsinghua.edu.cn</code>
 
-#### Education  
-**XX University**, Master of XX (XX – XX)  
-• GPA: XX/XX  
+#### Education
+**Tsinghua University**, B.S. in Mathematical Foundations & Industrial Engineering (2023.09 – 2027.07)
+• GPA: 3.7/4.0 (top 30%)
 
-**XX University**, Exchange student <br>  
-• As a XX, represented my college as an outstanding student for a XX exchange program.  
+#### Research Interests
+Human-Computer Interaction, Intelligent System User Experience, Cognitive Ergonomics, AI-Driven Interactive Systems.
 
-**XX University**, Honours Bachelor of XX (XX – XX)  
-• GPA: XX/XX (top XX%)  
-
-#### Research Interests  
-XX, XX, XX, XX.
+#### Skills
+**Programming**: C++, Python, Objective-C, Swift, SQL
+**Research Tools**: MATLAB (Homer3 for fNIRS), SPSS, R, SEM (Amos)
+**Frameworks**: Flask, iOS native development (Core Haptics), LLM API integration
